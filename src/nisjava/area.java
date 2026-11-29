@@ -28,5 +28,7 @@ public class area {
 	
 	int areaa = ll*bb;
 	System.out.println("Final outout area = "+ areaa);
+	sc.close();
 	}
+	
 }
