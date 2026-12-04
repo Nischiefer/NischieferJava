@@ -16,8 +16,8 @@ class AddDistance{
 		
 		}
 	
-	AddDistance add(AddDistance d2) {
-		AddDistance result = new AddDistance();
+	AddDistance add(AddDistance d2) {				//d2 as a parameter aaucha which is to be addded to d1!!
+		AddDistance result = new AddDistance();				//d1.add(d2); 		call huncha so this = d1 here!!!
 		result.feet = this.feet + d2.feet;
 		result.inches = this.inches + d2.inches;
 		
