@@ -14,9 +14,11 @@ public class Q4Rectangle {
 	}
 	void area() {
 		System.out.printf("Area = " + length*breadth);
+		System.out.println();
 	}
 	
 	void perimeter() {
 		System.out.println("Perimeter = " + 2*(length+ breadth));
+		System.out.println();
 	}
 }
