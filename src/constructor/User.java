@@ -13,7 +13,6 @@ public class User {
 //		password = "9999";
 //	}
 	
-	
 //	//Parameterized Constructor
 //	User(String un , String psw){
 //		userName = un;
