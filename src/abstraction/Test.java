@@ -7,6 +7,21 @@ public class Test {
 		bn.getInterestRate();
 		bn.moneyExRate();
 		
+		
+		
+		UserService us = new UserServiceImpl();
+		
+		us.addUser();
+		us.deleteUser();
+		
+//		
+//		CommonService cs = new UserServiceImpl();
+//		cs.print();
+//		
+		
+		us.print();
+		UserService.email();
+		
 	}
 
 }
